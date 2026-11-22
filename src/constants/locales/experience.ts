@@ -28,6 +28,26 @@ export const experience = {
             },
             {
                 id: 2,
+                timeRange: "October 2026 - Present",
+                logo: "ZHAW.jpg",
+                title: "ZHAW School of Engineering",
+                shortTitle: "ZHAW SoE",
+                underTitle: "Part-Time, Zurich",
+                shortDescription: "Teaching Assistant Theoretical Computer Science",
+                detailedDescription: {
+                    teams: [
+                        {
+                            id: 1,
+                            title: "Tasks",
+                            points: [
+                                "Providing support to students, creating exercises and grading assignments",
+                            ]
+                        },
+                    ]
+                }
+            },
+            {
+                id: 3,
                 timeRange: "August 2022 - July 2025",
                 logo: "SwissRe.png",
                 title: "Swiss Re",
