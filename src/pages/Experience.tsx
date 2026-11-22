@@ -36,6 +36,7 @@ export default function Experience() {
                                 <CustomText
                                     title={item.timeRange}
                                 />
+                                <br />
                                 <Accordion
                                     logo={item.logo}
                                     title={item.title}
@@ -74,6 +75,7 @@ export default function Experience() {
                                 <CustomText
                                     title={item.timeRange}
                                 />
+                                <br />
                                 <Accordion
                                     logo={item.logo}
                                     title={item.title}
