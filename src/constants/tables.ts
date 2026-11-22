@@ -61,4 +61,14 @@ export const dotColors = {
     inactive: "#ce1515f9"
 } as const
 
+export const projectStatusLabels = {
+    active: "Active",
+    archived: "Archived",
+    inactive: "Inactive"
+} as const
+
+export const viewOptions = ["grid", "list"] as const
+
+export type ViewOption = typeof viewOptions[number]
+
 export const colorOptions = defaultTheme.colors

@@ -2,16 +2,23 @@ import { buttonColorOptions } from "../../constants/tables"
 
 interface WindowButtonProps {
     color: "red" | "yellow" | "green"
-    href: string
+    href?: string
+    label?: string
+    onClick?: () => void
 }
 
-export default function WindowButton({ color, href }: WindowButtonProps) {
+export default function WindowButton({
+    color,
+    href = "/",
+    label,
+    onClick
+}: WindowButtonProps) {
     const style = buttonColorOptions[color]
 
     return(
         <button
             type="button"
-            aria-label={`Go to ${href}`}
+            aria-label={label ?? `Go to ${href}`}
             className={`
                 size-2.5
                 rounded-full
@@ -24,7 +31,7 @@ export default function WindowButton({ color, href }: WindowButtonProps) {
                 ${style.shadow}
                 ${style.hoverShadow}
             `}
-            onClick={() => window.open(href, "_self")}
+            onClick={() => onClick ? onClick() : window.open(href, "_self")}
         />
     )
 }

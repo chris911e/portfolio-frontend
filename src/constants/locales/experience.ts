@@ -131,7 +131,7 @@ export const projects = [
         preview: "/gif/infra.gif",
         shortDescription: "End to end reliable multi-stage home infrastructure self-hosted on my personal Home Lab for my personal projects",
         tags: [
-            "Kubernetes", "Grafana", "ArgoCD", "GitOps", "Obsverability", "Logging", "Helm"
+            "Kubernetes", "Grafana", "ArgoCD", "GitOps", "Helm"
         ],
         github: "https://github.com/chris911e/helm",
         status: "active"
@@ -148,3 +148,5 @@ export const projects = [
         status: "active"
     },
 ] as const
+
+export type Project = typeof projects[number]
