@@ -7,6 +7,7 @@ export const experience = {
             {
                 id: 1,
                 timeRange: "March 2026 - Present",
+                ongoing: true,
                 logo: "AXA.png",
                 title: "AXA",
                 shortTitle: "AXA",
@@ -29,9 +30,10 @@ export const experience = {
             {
                 id: 2,
                 timeRange: "October 2026 - Present",
+                ongoing: true,
                 logo: "ZHAW.jpg",
                 title: "ZHAW School of Engineering",
-                shortTitle: "ZHAW SoE",
+                shortTitle: "ZHAW",
                 underTitle: "Part-Time, Zurich",
                 shortDescription: "Teaching Assistant Theoretical Computer Science",
                 detailedDescription: {
@@ -49,6 +51,7 @@ export const experience = {
             {
                 id: 3,
                 timeRange: "August 2022 - July 2025",
+                ongoing: false,
                 logo: "SwissRe.png",
                 title: "Swiss Re",
                 shortTitle: "Swiss Re",
@@ -90,9 +93,10 @@ export const experience = {
             {
                 id: 1,
                 timeRange: "September 2025 - Present",
+                ongoing: true,
                 logo: "ZHAW.jpg",
                 title: "ZHAW School of Engineering",
-                shortTitle: "ZHAW SoE",
+                shortTitle: "ZHAW",
                 underTitle: "Part-Time, Zurich",
                 shortDescription: "BSc of Sciences in Computer Science",
                 detailedDescription: {
@@ -106,12 +110,13 @@ export const experience = {
                         }
                     ],
                     completed: false,
-                    grade: 5.4
+                    grade: 5.5
                 }
             },
             {
                 id: 2,
                 timeRange: "August 2021 - July 2025",
+                ongoing: false,
                 logo: "BBW.jpg",
                 title: "BBW Vocational Training School",
                 shortTitle: "BBW",
