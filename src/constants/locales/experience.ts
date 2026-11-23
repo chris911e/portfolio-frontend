@@ -22,6 +22,8 @@ export const experience = {
                                 "Extended regression tests across 4 JMeter test plans with BeanShell assertions, raising test coverage from 70% to 95%, including documentation",
                                 "Optimised test-data SQL queries through tighter scoping, cutting queried data volume by approx. 33%",
                                 "Remediated critical vulnerabilities through dependency upgrades, code refactoring and migration of Helm repositories",
+                                "Verified integrations and coordinated with external providers during an API Gateway migration",
+                                "Extracted a service from the monolith into an independently deployable, scalable microservice"
                             ]
                         },
                     ]
@@ -35,14 +37,14 @@ export const experience = {
                 title: "ZHAW School of Engineering",
                 shortTitle: "ZHAW",
                 underTitle: "Part-Time, Zurich",
-                shortDescription: "Teaching Assistant Theoretical Computer Science",
+                shortDescription: "Teaching Assistant",
                 detailedDescription: {
                     teams: [
                         {
                             id: 1,
-                            title: "Tasks",
+                            title: "Providing support to students, creating exercises and grading assignments in:",
                             points: [
-                                "Providing support to students, creating exercises and grading assignments",
+                                "Theoretical Computer Science"
                             ]
                         },
                     ]
@@ -81,7 +83,7 @@ export const experience = {
                             id: 3,
                             title: "Detection & Engineering · August 2022 - August 2023",
                             points: [
-                                "Developeddetectionrules(KQL)formaliciousSMBfiletransfersviaCobaltStrike",
+                                "Developed detection rules (KQL) for malicious SMB file-transfers via CobaltStrike",
                                 "Analysed vulnerabilities using MITRE ATT&CK and presented findings to stakeholders",
                             ]
                         },
