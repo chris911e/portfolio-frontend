@@ -12,7 +12,7 @@ export const experience = {
                 title: "AXA",
                 shortTitle: "AXA",
                 underTitle: "Part-Time, Zurich",
-                shortDescription: "DevOps Engineer Working Student",
+                shortDescription: "Software Engineer Working Student",
                 detailedDescription: {
                     teams: [
                         {
@@ -22,8 +22,7 @@ export const experience = {
                                 "Extended regression tests across 4 JMeter test plans with BeanShell assertions, raising test coverage from 70% to 95%, including documentation",
                                 "Optimised test-data SQL queries through tighter scoping, cutting queried data volume by approx. 33%",
                                 "Remediated critical vulnerabilities through dependency upgrades, code refactoring and migration of Helm repositories",
-                                "Verified integrations and coordinated with external providers during an API Gateway migration",
-                                "Extracted a service from the monolith into an independently deployable, scalable microservice"
+                                "Extracted a document delivery service, designed to scale to bulk runs of over 1M to a standalone microservice"
                             ]
                         },
                     ]
