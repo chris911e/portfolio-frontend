@@ -81,7 +81,13 @@ ghcr.io/chris911e/portfolio-frontend:<commit-sha>
 ghcr.io/chris911e/portfolio-frontend:<version>
 ```
 
-The version tag comes from the [VERSION](VERSION) file, so bump it before merging a release.
+The version comes from git tags: `<major>.<minor>.<commits since tag>`, computed in the workflow. Every commit gets a new patch number automatically. To bump major/minor, tag and push:
+
+```
+git tag v2.0 && git push --tags   # builds 2.0.0, then 2.0.1, 2.0.2, ...
+```
+
+Local builds work it out the same way, with `-dirty` added for uncommitted changes (e.g. `1.2.3-dirty`), or show `dev` without a tag.
 
 ## License
 

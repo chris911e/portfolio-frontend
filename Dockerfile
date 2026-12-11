@@ -9,6 +9,9 @@ RUN --mount=type=cache,target=/root/.npm npm ci
 
 COPY . .
 
+ARG APP_VERSION=dev
+ENV APP_VERSION=$APP_VERSION
+
 RUN npm run build
 
 # Production Stage
