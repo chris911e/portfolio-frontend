@@ -35,7 +35,7 @@ jobs:
   docker:
     needs: environment
     runs-on: ubuntu-latest
-    environment: production
+    environment: dev
     permissions:
       contents: read
       packages: write
