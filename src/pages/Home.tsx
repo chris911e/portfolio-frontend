@@ -130,7 +130,7 @@ export default function Home() {
                     className="text-sm text-[#909692] stagger-in"
                     style={{ animationDelay: `${8 * delayStep}ms` }}
                 >
-                    2026 · {import.meta.env.VITE_APP_VERSION}
+                    2026 · v{import.meta.env.VITE_APP_VERSION}
                 </span>
             </div>
 
