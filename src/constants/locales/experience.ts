@@ -6,23 +6,22 @@ export const experience = {
         career: [
             {
                 id: 1,
-                timeRange: "March 2026 - Present",
+                timeRange: "Incoming March 2027",
                 ongoing: true,
-                logo: "AXA.png",
-                title: "AXA",
-                shortTitle: "AXA",
-                underTitle: "Part-Time, Zurich",
-                shortDescription: "Software Engineer Working Student",
+                logo: "Siemens.jpg",
+                title: "Siemens",
+                shortTitle: "Siemens",
+                underTitle: "Part-Time, Zug",
+                shortDescription: "Security Engineer Working Student",
                 detailedDescription: {
                     teams: [
                         {
                             id: 1,
                             title: "Tasks",
                             points: [
-                                "Extended regression tests across 4 JMeter test plans with BeanShell assertions, raising test coverage from 70% to 95%, including documentation",
-                                "Optimised test-data SQL queries through tighter scoping, cutting queried data volume by approx. 33%",
-                                "Remediated critical vulnerabilities through dependency upgrades, code refactoring and migration of Helm repositories",
-                                "Extracted a document delivery service, designed to scale to bulk runs of over 1M to a standalone microservice"
+                                "Vulnerability analysis and remediation across 6,000+ products, focused on OT infrastructure",
+                                "Security workflows automation (vulnerability management, threat analysis) using Python/Go and AI agentic workflows",
+                                "Develop and monitor test environments to validate system defenses and security controls",
                             ]
                         },
                     ]
@@ -51,6 +50,30 @@ export const experience = {
             },
             {
                 id: 3,
+                timeRange: "March 2026 - December 2026",
+                ongoing: false,
+                logo: "AXA.png",
+                title: "AXA",
+                shortTitle: "AXA",
+                underTitle: "Part-Time, Zurich",
+                shortDescription: "Software Engineer Working Student",
+                detailedDescription: {
+                    teams: [
+                        {
+                            id: 1,
+                            title: "Tasks",
+                            points: [
+                                "Extended regression tests across 4 JMeter test plans with BeanShell assertions, raising test coverage from 70% to 95%, including documentation",
+                                "Optimised test-data SQL queries through tighter scoping, cutting queried data volume by approx. 33%",
+                                "Remediated critical vulnerabilities through dependency upgrades, code refactoring and migration of Helm repositories",
+                                "Extracted a document delivery service, designed to scale to bulk runs of over 1M to a standalone microservice"
+                            ]
+                        },
+                    ]
+                }
+            },
+            {
+                id: 4,
                 timeRange: "August 2022 - July 2025",
                 ongoing: false,
                 logo: "SwissRe.png",
