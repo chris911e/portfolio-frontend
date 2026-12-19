@@ -12,7 +12,7 @@ export default function App() {
   const { theme } = useTheme()
 
   return (
-    <div className={`${theme.colors.primary} ${theme.text.primary} min-h-screen font-[Fira_Code]`}>
+    <div className={`${theme.colors.primary} ${theme.text.primary} min-h-screen font-[Roboto_Mono]`}>
         <BrowserRouter>
             <Routes>
                 <Route path='/' element={<Layout />}>
